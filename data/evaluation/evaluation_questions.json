@@ -1,0 +1,122 @@
+[
+    {
+        "id": "Q01",
+        "query": "How many annual paid leave days does a full-time employee receive?",
+        "expected_source": "hr_policy.pdf",
+        "expected_page": 1
+    },
+    {
+        "id": "Q02",
+        "query": "How many days of annual leave can employees carry forward?",
+        "expected_source": "hr_policy.pdf",
+        "expected_page": 1
+    },
+    {
+        "id": "Q03",
+        "query": "How far in advance should annual leave normally be requested?",
+        "expected_source": "hr_policy.pdf",
+        "expected_page": 1
+    },
+    {
+        "id": "Q04",
+        "query": "Are public holidays deducted from annual leave?",
+        "expected_source": "hr_policy.pdf",
+        "expected_page": 1
+    },
+    {
+        "id": "Q05",
+        "query": "Where can employees check their remaining leave balance?",
+        "expected_source": "hr_policy.pdf",
+        "expected_page": 1
+    },
+    {
+        "id": "Q06",
+        "query": "How many paid sick leave days are provided each year?",
+        "expected_source": "hr_policy.pdf",
+        "expected_page": 2
+    },
+    {
+        "id": "Q07",
+        "query": "When may HR request a medical certificate for sick leave?",
+        "expected_source": "hr_policy.pdf",
+        "expected_page": 2
+    },
+    {
+        "id": "Q08",
+        "query": "How many working days of paternity leave are available?",
+        "expected_source": "hr_policy.pdf",
+        "expected_page": 2
+    },
+    {
+        "id": "Q09",
+        "query": "Can unused sick leave be converted into cash?",
+        "expected_source": "hr_policy.pdf",
+        "expected_page": 2
+    },
+    {
+        "id": "Q10",
+        "query": "What are the standard daily working hours?",
+        "expected_source": "hr_policy.pdf",
+        "expected_page": 3
+    },
+    {
+        "id": "Q11",
+        "query": "What is the minimum required employee password length?",
+        "expected_source": "it_security_policy.pdf",
+        "expected_page": 1
+    },
+    {
+        "id": "Q12",
+        "query": "Which systems require multi-factor authentication?",
+        "expected_source": "it_security_policy.pdf",
+        "expected_page": 1
+    },
+    {
+        "id": "Q13",
+        "query": "What principle determines the system permissions employees receive?",
+        "expected_source": "it_security_policy.pdf",
+        "expected_page": 2
+    },
+    {
+        "id": "Q14",
+        "query": "How frequently are employee access rights reviewed?",
+        "expected_source": "it_security_policy.pdf",
+        "expected_page": 2
+    },
+    {
+        "id": "Q15",
+        "query": "Where must confidential company information be stored?",
+        "expected_source": "it_security_policy.pdf",
+        "expected_page": 3
+    },
+    {
+        "id": "Q16",
+        "query": "How many days do employees have to submit expense claims?",
+        "expected_source": "finance_policy.pdf",
+        "expected_page": 1
+    },
+    {
+        "id": "Q17",
+        "query": "What additional approval is required for expense claims above 10000 rupees?",
+        "expected_source": "finance_policy.pdf",
+        "expected_page": 1
+    },
+    {
+        "id": "Q18",
+        "query": "What is the daily meal reimbursement limit during business travel?",
+        "expected_source": "finance_policy.pdf",
+        "expected_page": 2
+    },
+    {
+        "id": "Q19",
+        "query": "How many engineer approvals are required for critical module changes?",
+        "expected_source": "engineering_handbook.pdf",
+        "expected_page": 1
+    },
+    {
+        "id": "Q20",
+        "query": "What must be available before a production deployment?",
+        "expected_source": "engineering_handbook.pdf",
+        "expected_page": 3
+    }
+]
