@@ -10,3 +10,5 @@ data/uploads/
 htmlcov/
 .vscode/
 .idea/
+# Isolated retrieval evaluation database
+data/evaluation/qdrant_eval_storage/

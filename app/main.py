@@ -1,4 +1,4 @@
-
+from app.services.document_service import DocumentService
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
@@ -41,6 +41,11 @@ async def lifespan(app: FastAPI):
         qdrant_store=qdrant_store
     )
 
+    app.state.document_service = DocumentService(
+        embedding_service=embedding_service,
+        qdrant_store=qdrant_store
+    )
+
     yield
 
     print("Shutting down Document Search API...")
@@ -54,7 +59,6 @@ app = FastAPI(
     version="1.0.0",
     lifespan=lifespan
 )
-
 
 app.include_router(health.router, tags=["Health"])
 
