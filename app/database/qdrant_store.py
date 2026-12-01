@@ -107,3 +107,41 @@ class QdrantStore:
 
     def close(self):
         self.client.close()
+
+
+    def replace_document(self, source: str, points: list[dict]):
+
+        self.delete_document(source)
+
+        if not points:
+            return
+
+        self.client.upsert(
+            collection_name=self.collection,
+            points=[
+                models.PointStruct(
+                    id=point["id"],
+                    vector=point["vector"],
+                    payload=point["payload"]
+                )
+                for point in points
+            ],
+            wait=True
+        )
+
+    def delete_document(self, source: str):
+
+        self.client.delete(
+            collection_name=self.collection,
+            points_selector=models.FilterSelector(
+                filter=models.Filter(
+                    must=[
+                        models.FieldCondition(
+                            key="source",
+                            match=models.MatchValue(value=source)
+                        )
+                    ]
+                )
+            ),
+            wait=True
+        )
